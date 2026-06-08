@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบทดสอบ</title>
+    <link rel="icon" url:"https://s3.getstickerpack.com/storage/uploads/sticker-pack/hamster-1/sticker_16.png?75ede68bad12af8b714e3ccfa8e48fd2&d=200x200">
+    <style>
+       body{
+        background-color: antiquewhite;
+
+       }
+       button{
+        font-size: x-large;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        
+        
+        
+
+       }
+       .correct{
+        background-color: red;
+        width: 500px;
+        height: 200px;
+        left:200px;
+        padding: 0px;
+        border-radius: 50px;
+        
+    
+       }
+       
+       .incorrect{
+        background-color: rgb(19, 227, 47);
+        left:200px;
+        width: 450px;
+        height: 200px;
+        border-radius: 50px;
+       }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 id="title"> ข้อใดคือความหมายของelement</h1>
+        <button class="correct"> <a class"cc" src="page5.html">คือการบอกความหมายของบล็อคนึงซึ่งเรียกว่าelement</a></button>
+        <button class="incorrect">คือคำสั่งของtag</button>
+        <script>
+            const btn = document.queryselector(".cc");
+            const ibtn = document.querySelector(".incorrect");
+
+            ibtn.addEventListener("click") function(){
+                alert("ผิดหน่อยน้า ลองใหม่" src="https://s3.getstickerpack.com/storage/uploads/sticker-pack/hamster-1/sticker_10.png?75ede68bad12af8b714e3ccfa8e48fd2&d=200x200");
+            }
+        </script>
+        <script>
+            const titleText = "ข้อใดคือความหมายของelement";
+            const title = document.querySelector('#title');
+            title.textContent = "";
+
+            let index = 0;
+            const typingSpeed = 100;
+
+            function typeNextCharacter() {
+                if (index < titleText.length) {
+                    title.textContent += titleText.charAt(index);
+                    index++;
+                    setTimeout(typeNextCharacter, typingSpeed);
+                }
+            }
+
+            window.addEventListener('DOMContentLoaded', typeNextCharacter);
+        </script>
+        
+    </div>
+</body>
+</html>
